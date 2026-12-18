@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+		content="MusicPlayer project for devChallenges.io" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+   <link
+      rel="icon"
+      href="resources/favicon.ico"
+      type="image/x-icon"
+      sizes="96x96"
+    />
+  <title>
+    Build a Music Player App
+  </title>
+</head>
+
+<body>
+  <div class="player">
+    <img id="song-cover" src="" alt="">
+    <div class="song-info">
+    <h2 id="song-title"></h2>
+    <p id="song-artist"></p>
+    </div>
+    <div class="time">
+      <div class="progress">
+      <div id="current-time">0:00</div>
+      <div id="total-time">0:00</div>
+      </div>
+      <input id="duration" type="range" min="0" max="100" value="0">
+      
+    </div>
+    
+
+  <div class="options">
+    <button id="prev">
+      <img src="img/Stop_and_play_fill-1.svg" alt="">
+    </button>
+    <button id="play"><img src="img/Play_fill.svg" alt=""></button>
+    <button id="next"><img src="img/Stop_and_play_fill_reverse.svg" alt=""></button>
+  </div>  
+    </div>
+   
+  <script src="script.js"></script>
+</body>
+
+</html>
