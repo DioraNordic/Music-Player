@@ -9,7 +9,7 @@
 
 <div align="center">
   <h3>
-    <a href="{https://your-url-to-the-solution}">
+    <a href="https://dioranordic.github.io/Music-Player/">
       Solution
     </a>
     <span> | </span>
