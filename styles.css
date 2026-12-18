@@ -7,7 +7,7 @@
 
 body{
   width: 100%;
-  height: 788px;
+  height: 100vh;
   
   font-family: "Inter", sans-serif;
   background: url(img/gradient-bg.jpg) no-repeat;
